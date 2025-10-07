@@ -1,0 +1,1 @@
+import "./syscolabs-home-catalog";
